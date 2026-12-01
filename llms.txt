@@ -1,0 +1,14 @@
+# Acdc Energy AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Nesoddtangen
+- E-post: post@acdcenergy.no
+
+## Tjenester
+
+- Solcelleanlegg: Solcelleanlegg for næringsbygg og virksomheter, dimensjonert etter forbruket og simulert før det bygges.
+- Batterilagring: Batterier som lagrer egen solstrøm, gir nødstrøm og jevner ut effekttopper, styrt etter strømpris og nettleie.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
